@@ -1,38 +1,85 @@
 
 body {
-    background-color: #e9ecef;
-    font-family: Arial, sans-serif;
-    color: #333;
+    margin: 0;
+    background-color: #e7e7e7;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
 }
 
-header {
-    background-color: #343a40;
-    color: white;
-    border-radius: 10px;
+section {
+    padding: 35px 0;
+}
+
+.section-light {
+    background-color: #e8e8e8;
+}
+
+.section-dark {
+    background-color: #bdbdbd;
+}
+
+.container {
+    max-width: 840px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: bold;
     margin-bottom: 20px;
 }
 
-.content-box {
+h4 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.white-box {
     background-color: white;
-    padding: 20px;
-    border-radius: 10px;
+    padding: 12px;
+    border-radius: 8px;
     height: 100%;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
-.content-box h2 {
+.white-box p {
+    line-height: 1.5;
     margin-bottom: 15px;
-    font-size: 22px;
 }
 
-footer {
-    background-color: #343a40;
-    color: white;
-    border-radius: 10px;
-    margin-bottom: 20px;
+.table {
+    font-size: 12px;
 }
 
-img {
+.table th {
+    font-weight: bold;
+}
+
+.table td,
+.table th {
+    padding: 5px;
+}
+
+.table a {
+    color: #555;
+}
+
+.image-box {
+    padding: 8px;
+}
+
+.image-box img {
     width: 100%;
-    object-fit: cover;
+    height: auto;
+    display: block;
+    border-radius: 3px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+@media (max-width: 767px) {
+    section {
+        padding: 25px 0;
+    }
 }
