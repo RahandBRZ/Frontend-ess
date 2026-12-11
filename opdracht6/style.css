@@ -1,0 +1,77 @@
+
+/* MOBIEL */
+body {
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "nav"
+        "hero"
+        "categories"
+        "main"
+        "footer";
+    gap: 10px;
+}
+
+header {
+    grid-area: header;
+}
+
+nav {
+    grid-area: nav;
+}
+
+.hero {
+    grid-area: hero;
+}
+
+.categories {
+    grid-area: categories;
+}
+
+main {
+    grid-area: main;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+}
+
+footer {
+    grid-area: footer;
+}
+
+/* TABLET */
+@media (min-width: 768px) {
+    body {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "header header"
+            "nav nav"
+            "hero hero"
+            "categories categories"
+            "main main"
+            "footer footer";
+    }
+
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+    body {
+        grid-template-columns: 1fr 3fr;
+        grid-template-areas:
+            "header header"
+            "nav nav"
+            "hero hero"
+            "categories main"
+            "footer footer";
+    }
+
+    main {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
